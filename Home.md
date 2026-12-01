@@ -14,12 +14,15 @@
 
 # Разделы
 
-* [Устав проекта](url)
-* [План](План)
-* [Протоколы встреч](url)
+* [Устав проекта](Project_Charter)
+* [План](Plan)
+* [Протоколы встреч](Meeting_protocols)
+* [Реестр решений](Registry_of_decisions)
+* [Риски и допущения](Risks_and_assumptions)
+* [Глоссарий](Glossary)
+* [Результаты](Results)
 
 
-* Другие разделы в разработке
 
 # Ссылки
 * репозиторий проекта [GitHub](https://github.com/A24-0/metadata-anonymizer)
